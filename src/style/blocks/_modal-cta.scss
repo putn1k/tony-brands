@@ -1,0 +1,42 @@
+.modal-cta {
+
+  &__title {
+    margin: 0;
+    margin-bottom: 24px;
+    text-align: center;
+
+    & span {
+      color: var(--gray-light);
+    }
+  }
+
+  &__descr {
+    margin: 0;
+    margin-bottom: 24px;
+    color: var(--gray-light);
+    text-align: center;
+  }
+
+  &__form {
+    --color-check: 6E6E6E;
+
+    display: grid;
+    row-gap: 8px;
+  }
+
+  &__select {
+    --top-ofset: 0;
+  }
+
+  &__submit {
+    margin-top: 24px;
+
+    @include media-min ( $lg ) {
+      padding: 14px 48px;
+    }
+  }
+
+  &__note {
+    margin-top: 24px;
+  }
+}

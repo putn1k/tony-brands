@@ -1,0 +1,68 @@
+<div class="hystmodal modal" aria-hidden="true"
+     id="discuss-project-modal">
+  <div class="hystmodal__wrap">
+    <div class="hystmodal__window" role="dialog" data-lenis-prevent aria-modal="true">
+      <div class="modal__content">
+        <button class="modal__close" type="button" aria-label="Закрыть окно" data-hystclose>
+          <svg width="30" height="30" aria-hidden="true">
+            <use xlink:href="assets/img/sprite.svg#cross"></use>
+          </svg>
+        </button>
+        <div>
+          <section class="modal-cta">
+            <h3 class="h2 modal-cta__title">Рассказать <span>о задаче</span></h3>
+            <p class="t2 modal-cta__descr">Хороший мерч — это про детали. Опишите задачу, а мы подскажем лучшее решение</p>
+            <form class="modal-cta__form" action="#" data-validate id="discuss-project" autocomplete="off">
+              <input type="hidden" name="Форма" value="Рассказать о задаче">
+              <label class="form-field">
+                <input class="form-field__input" type="text" name="Имя" placeholder="Имя">
+                <span class="form-field__label">Имя</span>
+              </label>
+              <label class="form-field">
+                <input class="form-field__input" type="tel" name="Телефон" data-validate="phone" placeholder="Телефон" required>
+                <span class="form-field__label">Телефон</span>
+              </label>
+              <label class="form-field">
+                <input class="form-field__input" type="email" name="E-mail" placeholder="E-mail">
+                <span class="form-field__label">E-mail</span>
+              </label>
+              <label class="form-field">
+                <input class="form-field__input" type="text" name="Название&nbsp;компании" placeholder="Название компании">
+                <span class="form-field__label">Название компании</span>
+              </label>
+              <div>
+                <label class="form-field">
+                  <input class="form-field__input" type="text" name="Сайт&nbsp;компании" data-validate="company-site-url" placeholder="Ссылка компании" required>
+                  <span class="form-field__label">Сайт</span>
+                </label>
+                <p class="t-sm">Нам важно понимать с какой компанией мы планируем сотрудничать, чтобы делать качественные предложения по одежде и сувенирке</p>
+              </div>
+              <div class="form-field">
+                <select class="form-field__input" name="Способ&nbsp;связи">
+                  <option value="" disabled selected hidden>Выбрать</option>
+                  <option value="Telegram">Telegram</option>
+                  <option value="What's App">What's App</option>
+                  <option value="Почта">Почта</option>
+                  <option value="Звонок по телефону">Звонок по телефону</option>
+                </select>
+                <span class="form-field__label">Как с вами удобнее связаться?</span>
+              </div>
+              <label class="form-field">
+                <textarea class="form-field__input form-field__input--area" name="Комментарии" placeholder="Комментарии"></textarea>
+                <span class="form-field__label">Комментарии</span>
+              </label>
+              <div class="form-change t-sm">
+                <label>
+                  <input class="form-change__input form-change__input--light" type="checkbox" data-validate="confirm" required>
+                  <span class="form-change__label">@include('../blocks/confirm-text.html')</span>
+                </label>
+              </div>
+              <button class="btn btn--accent modal-cta__submit" type="submit">Отправить</button>
+            </form>
+            <p class="t3 modal-cta__note">Если у вас срочный запрос напишите нам в <a href="https://t.me/welcometonybrands" target="_blank" rel="nofollow noreferer noopener">Telegram</a></p>
+          </section>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

@@ -2,18 +2,21 @@
   --modal-width: 640px;
   --modal-side-offset: 16px;
 
-  @include media-min ( $lg-e ) {
+  @include media-min ( $lg ) {
     --modal-width: 890px;
   }
 
   &__content {
     position: relative;
-    display: flex;
-    align-items: center;
     height: 100%;
     padding: 64px 16px 16px;
     color: var(--black);
     background-color: var(--white);
+    border-radius: 8px;
+
+    @include media-min ( $lg ) {
+      padding: 96px 32px 24px;
+    }
   }
 
   &__close {
@@ -25,5 +28,10 @@
     display: inline-flex;
     justify-content: center;
     align-items: center;
+
+    @include media-min ( $lg ) {
+      top: 24px;
+      right: 24px;
+    }
   }
 }

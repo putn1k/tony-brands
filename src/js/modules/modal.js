@@ -2,6 +2,8 @@ import HystModal from 'hystmodal';
 import {
   modalConfig
 } from './configs.js';
+import { lenisScroll } from "./settings.js";
+import { startScroll, stopScroll } from "./utils.js";
 
 const initModal = ( name, handler = 'data-hystmodal', options = {} ) => {
   if ( !name ) return;
@@ -27,12 +29,16 @@ const initModal = ( name, handler = 'data-hystmodal', options = {} ) => {
 };
 
 const beforeOpenCallback = ( modal ) => {
+  document.documentElement.classList.add('is-show-menu');
+  stopScroll( lenisScroll );
   switch ( modal.openedWindow.id ) {
     default:
       return;
   }
 };
 const afterCloseCallback = ( modal ) => {
+  document.documentElement.classList.remove('is-show-menu');
+  startScroll( lenisScroll );
   switch ( modal.openedWindow.id ) {
     default:
       return;
