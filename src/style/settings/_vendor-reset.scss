@@ -6,7 +6,7 @@
   color: var(--white);
 
   &::before {
-    background-color: var(--dark);
+    background-color: var(--black);
   }
 
   &--active {
@@ -23,11 +23,12 @@
   }
 
   &__window {
-    width: 100%;
+    width: calc(100% - var(--modal-side-offset, 15px) * 2);
     max-width: var(--modal-width, 400px);
     background: none;
 
     &--full {
+      width: 100%;
       grid-row: -1 / 1;
       max-width: none;
       margin: 0;

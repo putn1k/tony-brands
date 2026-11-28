@@ -1,0 +1,29 @@
+.modal {
+  --modal-width: 640px;
+  --modal-side-offset: 16px;
+
+  @include media-min ( $lg-e ) {
+    --modal-width: 890px;
+  }
+
+  &__content {
+    position: relative;
+    display: flex;
+    align-items: center;
+    height: 100%;
+    padding: 64px 16px 16px;
+    color: var(--black);
+    background-color: var(--white);
+  }
+
+  &__close {
+    @include btn-reset;
+
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+  }
+}
