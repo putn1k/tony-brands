@@ -48,17 +48,26 @@ const onCloseClick = () => {
 
 const onCloseComplete = () => {
   document.documentElement.classList.remove('is-show-modal');
-  menuEl.classList.add( 'is-standby-default' );
   startScroll( lenisScroll );
+  menuEl.classList.add( 'is-standby-default' );
   menuOpenEl.disabled = false;
 };
 
 const onMenuClick = ( evt ) => {
-  if ( !evt.target.classList.contains('burger-menu') ) return;
+  if ( !evt.target.closest('.burger-menu') ) return;
+
+  if ( evt.target.closest('[data-hystmodal]') ) {
+    menuEl.classList.add( 'is-standby-default' );
+    menuOpenEl.disabled = false;
+    menuEl.style = '';
+    menuWindowEl.style = '';
+    return;
+  };
+
   onCloseClick();
 };
 
-export const initMobileMenu = () => {
+const initMobileMenu = () => {
   if (!menuOpenEl || !menuCloseEl || !menuEl) return;
 
   menuOpenEl.addEventListener('click', onBurgerClick);
@@ -70,4 +79,9 @@ export const initMobileMenu = () => {
       onCloseClick();
     }
   } );
+};
+
+export {
+  onCloseClick,
+  initMobileMenu,
 };
