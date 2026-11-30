@@ -1,0 +1,112 @@
+<div class="hystmodal modal" aria-hidden="true"
+     id="brief-modal">
+  <div class="hystmodal__wrap">
+    <div class="hystmodal__window" role="dialog" data-lenis-prevent aria-modal="true">
+      <div class="modal__content">
+        <button class="modal__close" type="button" aria-label="Закрыть окно" data-hystclose>
+          <svg width="30" height="30" aria-hidden="true">
+            <use xlink:href="assets/img/sprite.svg#cross"></use>
+          </svg>
+        </button>
+        <div>
+          <section class="modal-cta">
+            <p class="h2 modal-cta__title">Заполните <span>бриф</span></p>
+            <form class="slider modal-quiz" id="brief-quiz" autocomplete="off">
+              <input type="hidden" name="Форма" value="Бриф">
+              <div class="modal-quiz__pagination" data-quiz-pagination></div>
+              <div class="swiper-wrapper slider__wrapper">
+                <div class="swiper-slide">
+                  <div class="modal-quiz__slide">
+                    <label class="form-field">
+                      <input class="form-field__input" type="text" name="Имя" placeholder="Имя">
+                      <span class="form-field__label">Имя</span>
+                    </label>
+                    <label class="form-field">
+                      <input class="form-field__input" type="tel" name="Телефон" placeholder="Телефон" required>
+                      <span class="form-field__label">Телефон</span>
+                    </label>
+                    <div class="form-field">
+                      <select class="form-field__input" name="Способ&nbsp;связи">
+                        <option value="" disabled selected hidden>Выбрать</option>
+                        <option value="Telegram">Telegram</option>
+                        <option value="What's App">What's App</option>
+                        <option value="Почта">Почта</option>
+                        <option value="Звонок по телефону">Звонок по телефону</option>
+                      </select>
+                      <span class="form-field__label">Как с вами удобнее связаться?</span>
+                    </div>
+                    <label class="form-field">
+                      <input class="form-field__input" type="text" name="Название&nbsp;компании" placeholder="Название компании">
+                      <span class="form-field__label">Название компании</span>
+                    </label>
+                    <label class="form-field">
+                      <input class="form-field__input" type="text" name="Отдел" placeholder="Отдел">
+                      <span class="form-field__label">Отдел</span>
+                    </label>
+                    <div class="modal-quiz__wide-field">
+                      <label class="form-field">
+                        <input class="form-field__input" type="text" name="Сайт&nbsp;компании" data-validate="company-site-url" placeholder="Ссылка компании" required>
+                        <span class="form-field__label">Сайт</span>
+                      </label>
+                      <p class="t-sm">Нам важно понимать с какой компанией мы планируем сотрудничать, чтобы делать качественные предложения по одежде и сувенирке</p>
+                    </div>
+                    <div class="modal-quiz__bottom modal-quiz__wide-field modal-quiz__nav">
+                      <button class="btn btn--accent" type="button" data-to-slide="next">Далее</button>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="modal-quiz__slide">
+                    <div class="modal-quiz__wide-field">
+                      <div class="t-sm">
+                        <p>Для каких задач в основном будет использоваться мерч? Например:</p>
+                        <ul>
+                          <li>для выступления на конференциях;</li>
+                          <li>в качестве подарков сотрудникам;</li>
+                          <li>для внутреннего магазина, где каждый сотрудник может купить себе, что захочет;</li>
+                          <li>для тимбилдинга.</li>
+                        </ul>
+                      </div>
+                      <label class="form-field form-field--no-label">
+                        <textarea class="form-field__input form-field__input--area" name="Задачи мерча" placeholder="Задачи мерча"></textarea>
+                      </label>
+                    </div>
+                    <div class="modal-quiz__bottom modal-quiz__wide-field modal-quiz__nav">
+                      <button class="btn btn--accent" type="button" data-to-slide="prev">Назад</button>
+                      <button class="btn btn--accent" type="button" data-to-slide="next">Далее</button>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="modal-quiz__slide">
+                    <div class="modal-quiz__wide-field">
+                      <div class="t-sm">
+                        <p>У вас есть понимание, какие хотели бы видеть товары и в каком количестве? Например:</p>
+                        <ul>
+                          <li>худи с карманом кенгуру, 80 шт</li>
+                          <li>блокнот софт тач - 200шт</li>
+                        </ul>
+                        <p>Если у вас нет понимания по товарам - ничего страшного. Наша команда предложит товары, основываясь на ответах в этом брифе</p>
+                      </div>
+                      <label class="form-field form-field--no-label">
+                        <textarea class="form-field__input form-field__input--area" name="Позиции" placeholder="Позиции"></textarea>
+                      </label>
+                    </div>
+                    <label class="form-field">
+                      <input class="form-field__input" type="text" name="Тиражи" placeholder="Тиражи">
+                      <span class="form-field__label">На какие тиражи вы ориентируетесь?</span>
+                    </label>
+                    <div class="modal-quiz__bottom modal-quiz__wide-field modal-quiz__nav">
+                      <button class="btn btn--accent" type="button" data-to-slide="prev">Назад</button>
+                      <button class="btn btn--accent" type="button" data-to-slide="next">Далее</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </form>
+          </section>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,6 +1,7 @@
 import ScrollTrigger from 'gsap/ScrollTrigger.js';
 import Swiper from 'swiper';
 import {
+  Pagination,
   Navigation,
   Autoplay,
   EffectFade,
@@ -17,7 +18,7 @@ const getStartDelay = (element) => {
 
 const initSlider = ( name, options = {} ) => {
   const defaultConfig = Object.assign( {}, {
-    modules: [ Navigation, Autoplay, EffectFade, EffectCoverflow ],
+    modules: [ Pagination, Navigation, Autoplay, EffectFade, EffectCoverflow ],
   }, sliderConfig.default );
   const customConfig = Object.assign( defaultConfig, options );
 
@@ -70,5 +71,6 @@ const initSliders = () => {
 };
 
 export {
+  initSlider,
   initSliders,
 };

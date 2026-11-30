@@ -7,6 +7,11 @@
   flex-direction: column-reverse;
   overflow: hidden;
   padding-top: var(--top-ofset);
+  background-color: var(--input-bg, transparent);
+
+  &--no-label {
+    --top-ofset: 0;
+  }
 
   &__input {
     @include input-base;
