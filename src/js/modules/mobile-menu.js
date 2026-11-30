@@ -9,7 +9,7 @@ const menuWindowEl = document.querySelector('.burger-menu__window');
 
 const onBurgerClick = () => {
   menuOpenEl.disabled = true;
-  document.documentElement.classList.add('is-show-menu');
+  document.documentElement.classList.add('is-show-modal');
   stopScroll( lenisScroll );
 
   menuEl.classList.remove( 'is-standby-default' );
@@ -47,7 +47,7 @@ const onCloseClick = () => {
 };
 
 const onCloseComplete = () => {
-  document.documentElement.classList.remove('is-show-menu');
+  document.documentElement.classList.remove('is-show-modal');
   menuEl.classList.add( 'is-standby-default' );
   startScroll( lenisScroll );
   menuOpenEl.disabled = false;
@@ -66,7 +66,7 @@ export const initMobileMenu = () => {
   menuEl.addEventListener('click', onMenuClick);
 
   document.addEventListener( 'keydown', ( evt ) => {
-    if ( isEscKey( evt ) && document.documentElement.classList.contains( 'is-show-menu' ) ) {
+    if ( isEscKey( evt ) && document.documentElement.classList.contains( 'is-show-modal' ) ) {
       onCloseClick();
     }
   } );

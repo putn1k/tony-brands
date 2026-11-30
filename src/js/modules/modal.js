@@ -29,7 +29,7 @@ const initModal = ( name, handler = 'data-hystmodal', options = {} ) => {
 };
 
 const beforeOpenCallback = ( modal ) => {
-  document.documentElement.classList.add('is-show-menu');
+  document.documentElement.classList.add('is-show-modal');
   stopScroll( lenisScroll );
   switch ( modal.openedWindow.id ) {
     default:
@@ -37,7 +37,7 @@ const beforeOpenCallback = ( modal ) => {
   }
 };
 const afterCloseCallback = ( modal ) => {
-  document.documentElement.classList.remove('is-show-menu');
+  document.documentElement.classList.remove('is-show-modal');
   startScroll( lenisScroll );
   switch ( modal.openedWindow.id ) {
     default:
