@@ -100,16 +100,14 @@
   }
 
   &__form {
+    --input-border-color: var(--gray);
+
     display: grid;
-    gap: 8px;
+    gap: 16px;
 
     @include media-min ( $md ) {
       grid-template-columns: repeat(2, 1fr);
       column-gap: 20px;
-    }
-
-    @include media-min ( $lg-e ) {
-      row-gap: 16px;
     }
 
     @include media-min ( $xl ) {

@@ -1,5 +1,4 @@
 .modal-cta {
-
   &__title {
     margin: 0;
     margin-bottom: 24px;
@@ -19,7 +18,7 @@
 
   &__form {
     display: grid;
-    row-gap: 8px;
+    row-gap: 16px;
 
     @include media-min ( $md ) {
       grid-template-columns: repeat(2, 1fr);
@@ -31,10 +30,6 @@
     @include media-min ( $md ) {
       grid-column: span 2;
     }
-  }
-
-  &__select {
-    --top-ofset: 0;
   }
 
   &__submit {

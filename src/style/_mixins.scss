@@ -64,7 +64,6 @@
   padding: 14px;
   width: 100%;
   color: inherit;
-  border: none;
   appearance: none;
 
   &:-webkit-autofill,
@@ -74,8 +73,6 @@
 }
 
 @mixin area-base {
-  @include input-base;
-
   resize: none;
   height: 6em;
   line-height: 1.3;

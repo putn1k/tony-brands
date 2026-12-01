@@ -1,86 +1,68 @@
 .form-field {
-  --top-ofset: 24px;
   $this: &;
 
   position: relative;
   display: flex;
   flex-direction: column-reverse;
   overflow: hidden;
-  padding-top: var(--top-ofset);
-  background-color: var(--input-bg, transparent);
-
-  &--no-label {
-    --top-ofset: 0;
-  }
 
   &__input {
     @include input-base;
 
-    &--area {
-      @include area-base;
-
-      color: var(--input-color, currentColor);
-      background-color: transparent;
-      font-weight: 500;
-      border-bottom: 1px solid var(--input-border-color, currentColor);
-      border-radius: 0;
-      padding: 0 0 8px;
-      outline: none;
-    }
-
     color: var(--input-color, currentColor);
-    background-color: transparent;
-    font-weight: 500;
+    background-color: var(--input-bg, transparent);
+    font-weight: 400;
+    border: none;
     border-bottom: 1px solid var(--input-border-color, currentColor);
     border-radius: 0;
-    padding: 0 0 8px;
+    padding: 8px;
     outline: none;
 
-    &:required {
-      &+#{$this}__label {
-        &::after {
-          content: ' *';
-        }
-      }
-
-      & + * + #{$this}__label {
-        &::after {
-          content: ' *';
-        }
-      }
+    &--area {
+      @include area-base;
     }
 
-    &:focus,
-    &.focus-visible,
-    &:not(:placeholder-shown) {
+    &--select {
+      line-height: 1.3;
+    }
+
+    &:required {
       & + #{$this}__label {
-        transform: translateY(-26px) scale(0.9);
-        opacity: 1;
+        &::after {
+          content: ' *';
+        }
       }
 
       & + * + #{$this}__label {
-        transform: translateY(-26px) scale(0.9);
-        opacity: 1;
+        &::after {
+          content: ' *';
+        }
       }
     }
 
     &::placeholder {
-      color: transparent;
+      color: var(--placeholder-color, revert);
     }
 
     &.is-invalid {
       border-color: var(--error-color);
+
+      & + #{$this}__label {
+        &::after {
+          color: var(--error-color);
+        }
+      }
+
+      & + * + #{$this}__label {
+        &::after {
+          color: var(--error-color);
+        }
+      }
     }
   }
 
   &__label {
-    position: absolute;
-    top: var(--top-ofset);
-    left: 0;
-    opacity: 0.5;
-    transition: var(--duration-default) ease-in-out;
-    transition-property: transform, opacity;
-    transform-origin: bottom left;
+    margin-left: 8px;
   }
 
   .error-message {
