@@ -57,7 +57,7 @@ const initModals = () => {
   initModal( 'siteModal', 'data-hystmodal', {
     beforeOpen: beforeOpenCallback,
     afterClose: afterCloseCallback,
-  } );
+  } ).open('#brief-modal');
 };
 
 export {

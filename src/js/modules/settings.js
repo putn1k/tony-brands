@@ -20,6 +20,7 @@ import {
 import { initFilters } from './filter-list.js';
 import { initScrollDirectionObserver } from './scroll-direction.js';
 import { initPopups } from './popup.js';
+import { initFormFileFields } from './form-file.js';
 
 
 const lenisScroll = new Lenis( smoothScrollConfig.lenis );
@@ -42,6 +43,7 @@ const initSiteSettings = () => {
   requestAnimationFrame( reloadScroll );
   initFilters();
   initPopups();
+  initFormFileFields();
 };
 
 export {
