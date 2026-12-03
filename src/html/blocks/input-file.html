@@ -1,0 +1,11 @@
+<div class="form-files">
+  @if(context.label){<p class="t-sm form-files__label">@label</p>}
+  <label class="form-file">
+    <input class="form-file__input is-empty" type="file" name="@name[]" accept=".pdf,.png,.jpg,.jpeg,.pptx,.docx,.zip" multiple>
+    <span class="form-file__status">
+      <span class="form-file__status-text">Перетащите файлы сюда, чтобы прикрепить</span>
+      <span class="form-file__or-separator">или</span>
+      <span class="btn btn--accent">Выберите файлы</span>
+    </span>
+  </label>
+</div>

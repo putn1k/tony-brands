@@ -13,12 +13,13 @@ export default class Quiz {
       allowTouchMove: false,
       effect: 'fade',
       speed: 100,
+      autoHeight: true,
       fadeEffect: {
             crossFade: true,
           },
       navigation: {
-        prevEl: '#brief-quiz [data-to-slide="prev"]',
-        nextEl: '#brief-quiz [data-to-slide="next"]',
+        prevEl: '[data-to-slide="prev"]',
+        nextEl: '[data-to-slide="next"]',
       },
       pagination: {
         el: '[data-quiz-pagination]',

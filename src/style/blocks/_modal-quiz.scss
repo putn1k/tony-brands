@@ -1,0 +1,85 @@
+.modal-quiz {
+  &__pagination {
+    --swiper-pagination-bullet-size: 24px;
+    --swiper-pagination-bullet-horizontal-gap: 8px;
+    --swiper-pagination-bullet-inactive-opacity: 1;
+    --swiper-pagination-bullet-inactive-color: transparent;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 0 24px;
+
+    & .swiper-pagination-bullet {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      flex-shrink: 0;
+      font-family: "Dela Gothic One", Arial, Helvetica, sans-serif;
+      line-height: 1;
+      font-weight: 400;
+      color: var(--gray-dark);
+      border: 1px solid currentColor;
+      background: none;
+    }
+
+    & .swiper-pagination-bullet-active {
+      color: var(--red);
+    }
+
+    @include media-min ( $lg ) {
+      --swiper-pagination-bullet-size: 32px;
+      --swiper-pagination-bullet-horizontal-gap: 20px;
+
+      & .swiper-pagination-bullet {
+        &:not(:last-child) {
+          position: relative;
+
+          &::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            right: -32px;
+            width: 24px;
+            height: 2px;
+            background-color: var(--gray-dark);
+            transform: translateY(-50%);
+          }
+        }
+      }
+    }
+  }
+
+
+  &__slide {
+    display: grid;
+    row-gap: 16px;
+
+    @include media-min ( $md ) {
+      grid-template-columns: repeat(2, 1fr);
+      column-gap: 30px;
+      row-gap: 24px;
+    }
+  }
+
+  &__wide-field {
+    @include media-min ( $md ) {
+      grid-column: span 2;
+    }
+  }
+
+  &__list {
+    display: grid;
+    row-gap: 8px;
+  }
+
+  &__nav {
+    display: flex;
+    column-gap: 30px;
+  }
+
+  &__btn {
+    flex-basis: 100%;
+    padding: 16px 32px;
+  }
+}

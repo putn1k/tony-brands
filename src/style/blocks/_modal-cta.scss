@@ -1,14 +1,4 @@
 .modal-cta {
-  &__title {
-    margin: 0;
-    margin-bottom: 24px;
-    text-align: center;
-
-    & span {
-      color: var(--gray-light);
-    }
-  }
-
   &__descr {
     margin: 0;
     margin-bottom: 24px;
@@ -22,7 +12,8 @@
 
     @include media-min ( $md ) {
       grid-template-columns: repeat(2, 1fr);
-      column-gap: 20px;
+      column-gap: 30px;
+      row-gap: 24px;
     }
   }
 

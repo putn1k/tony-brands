@@ -15,7 +15,7 @@
     border: none;
     border-bottom: 1px solid var(--input-border-color, currentColor);
     border-radius: 0;
-    padding: 8px;
+    padding: 14px 8px;
     outline: none;
 
     &--area {
@@ -137,8 +137,6 @@
 .form-radio {
   $this: &;
 
-  padding-top: 16px;
-
   .error-message {
     @include visually-hidden;
   }
@@ -157,17 +155,7 @@
     &:checked {
       &[type="radio"]+#{$this}__label {
         &::before {
-          background-image: url("data:image/svg+xml,%3Csvg width='22' height='22' viewBox='0 0 22 22' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M18.6218 5.27495C18.8175 5.45156 18.9429 5.69448 18.9746 5.95816C19.0062 6.22184 18.9419 6.48817 18.7937 6.7072L18.7102 6.8152L10.1037 16.6335C9.92178 16.841 9.66869 16.9705 9.39594 16.9955C9.1232 17.0206 8.85127 16.9394 8.63545 16.7685L8.53861 16.6801L3.32773 10.8694C3.12892 10.6745 3.01181 10.4095 3.00076 10.1294C2.98971 9.84924 3.08555 9.57556 3.26837 9.36523C3.4512 9.1549 3.70693 9.02409 3.98242 9C4.25791 8.97591 4.53196 9.06038 4.74761 9.23586L4.84929 9.32546L9.25279 14.3188L17.1027 5.36577C17.2924 5.14978 17.5589 5.01892 17.8437 5.0019C18.1285 4.98487 18.4083 5.08307 18.6218 5.27495Z' fill-rule='evenodd' clip-rule='evenodd' fill='%23F7F7F7'/%3E%3C/svg%3E%0A");
-        }
-      }
-    }
-
-    &--light {
-      &:checked {
-        &[type="radio"]+#{$this}__label {
-          &::before {
-            background-image: url("data:image/svg+xml,%3Csvg width='22' height='22' viewBox='0 0 22 22' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M18.6218 5.27495C18.8175 5.45156 18.9429 5.69448 18.9746 5.95816C19.0062 6.22184 18.9419 6.48817 18.7937 6.7072L18.7102 6.8152L10.1037 16.6335C9.92178 16.841 9.66869 16.9705 9.39594 16.9955C9.1232 17.0206 8.85127 16.9394 8.63545 16.7685L8.53861 16.6801L3.32773 10.8694C3.12892 10.6745 3.01181 10.4095 3.00076 10.1294C2.98971 9.84924 3.08555 9.57556 3.26837 9.36523C3.4512 9.1549 3.70693 9.02409 3.98242 9C4.25791 8.97591 4.53196 9.06038 4.74761 9.23586L4.84929 9.32546L9.25279 14.3188L17.1027 5.36577C17.2924 5.14978 17.5589 5.01892 17.8437 5.0019C18.1285 4.98487 18.4083 5.08307 18.6218 5.27495Z' fill-rule='evenodd' clip-rule='evenodd' fill='%23120402'/%3E%3C/svg%3E%0A");
-          }
+          background-image: url("data:image/svg+xml,%3Csvg width='16' height='16' viewBox='0 0 16 16' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Ccircle cx='8' cy='8' r='5' fill='%23FF280C'/%3E%3C/svg%3E%0A");
         }
       }
     }
@@ -188,10 +176,10 @@
       width: 16px;
       height: 16px;
       border: 1px solid var(--gray);
-      border-radius: 3px;
+      border-radius: 50%;
       background-repeat: no-repeat;
       background-position: center;
-      background-size: contain;
+      background-size: cover;
       transform: translateY(4px);
       margin-right: 8px;
     }
@@ -199,10 +187,66 @@
 }
 
 .form-files {
+
+  &__label {
+    margin: 0;
+    margin-bottom: 4px;
+  }
+
+  &__list {
+    @include list-reset;
+
+    display: grid;
+    row-gap: 8px;
+    padding: 8px 0;
+  }
+
+  &__item {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+  }
+
+  &__preview {
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+  }
+
+  &__name {
+    display: -webkit-box;
+    text-overflow: ellipsis;
+    line-clamp: 1;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    margin-right: 16px;
+  }
+
+  &__remove {
+    @include btn-reset;
+
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+    background-image: url("data:image/svg+xml,%3Csvg width='17' height='17' viewBox='0 0 17 17' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0.707153 0.707092L15.7067 15.7072' stroke-width='2' stroke='currentColor'/%3E%3Cpath d='M15.707 0.707092L0.707503 15.7072' stroke-width='2' stroke='currentColor'/%3E%3C/svg%3E%0A");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+  }
+}
+
+.form-file {
+  $this: &;
+
   display: flex;
   justify-content: center;
   width: 100%;
-  padding: 96px 24px;
+  padding: 64px 8px;
   border-radius: 8px;
   color: inherit;
   background-color: transparent;
@@ -216,13 +260,35 @@
 
   &__input {
     @include visually-hidden;
+
+    &.is-empty {
+      &+#{$this}__status {
+        --or-display: inline-block;
+      }
+    }
   }
 
   &__status {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     text-align: center;
+
+    &>span {
+      margin: 6px 0;
+    }
   }
 
-  &__btn {
-    pointer-events: none;
+  &__status-text, &__or-separator {
+    font-size: 12px;
+    font-weight: 500;
+
+    @include media-min ( $md ) {
+      font-size: 16px;
+    }
+  }
+
+  &__or-separator {
+    display: var(--or-display, none);
   }
 }

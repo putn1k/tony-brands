@@ -13,13 +13,13 @@
 
     position: relative;
     height: 100%;
-    padding: 64px 16px 16px;
+    padding: 32px 16px 16px;
     color: var(--black);
     background-color: var(--white-alt);
     border-radius: 8px;
 
     @include media-min ( $lg ) {
-      padding: 96px 32px 24px;
+      padding: 40px 32px 32px;
     }
   }
 
@@ -33,9 +33,25 @@
     justify-content: center;
     align-items: center;
 
+    & svg {
+      width: 24px;
+      height: 24px;
+    }
+
     @include media-min ( $lg ) {
       top: 24px;
       right: 24px;
+    }
+  }
+
+  &__title {
+    margin: 0;
+    margin-bottom: 24px;
+    text-align: center;
+    padding: 0 32px;
+
+    & span {
+      color: var(--gray-light);
     }
   }
 }
