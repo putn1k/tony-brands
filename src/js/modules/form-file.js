@@ -1,5 +1,6 @@
+const inMb = 1024 * 1024;
+const MAX_UPLOAD_SIZE = 10 * inMb;
 
-const MAX_UPLOAD_SIZE = 3145728;
 const MAX_FILES = 5;
 const START_MESSAGE = 'Перетащите файлы сюда, чтобы прикрепить';
 const ICON_SRC = 'assets/img/sprite.svg#file';
