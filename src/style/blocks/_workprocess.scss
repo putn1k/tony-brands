@@ -1,50 +1,5 @@
 .workprocess {
-  color: var(--white);
-  background-color: var(--black);
-  background-image: url('../img/gradients/gradient-v2.webp');
-  background-repeat: no-repeat;
-  background-position: top left;
-  background-size: cover;
-  padding: 48px 0;
-
-  @include media-min ( $md ) {
-    padding: 64px 0;
-  }
-
-  @include media-min ( $lg ) {
-    padding: 96px 0;
-  }
-
-  @include media-min ( $xl ) {
-    padding: 128px 0;
-  }
-
-  &__alt-color {
-    color: var(--gray);
-  }
-
-  &__title {
-    margin: 0;
-    margin-bottom: 24px;
-
-    @include media-min ( $xl ) {
-      margin-bottom: 32px;
-    }
-  }
-
-  &__text {
-    @include crop-offset;
-
-    margin-bottom: 24px;
-
-    @include media-min ( $lg-e ) {
-      margin-bottom: 32px;
-    }
-
-    @include media-min ( $xl ) {
-      margin-bottom: 64px;
-    }
-  }
+  --section-bg: url('../img/gradients/gradient-v2.webp');
 
   &__list {
     @include list-reset;
@@ -69,30 +24,32 @@
       position: absolute;
       top: 14px;
       left: 0;
-      color: var(--gray);
+      opacity: 0.5;
     }
 
     @include media-min ( $md ) {
       display: flex;
       align-items: flex-start;
+      padding: 24px 0;
 
       &::before {
         font-size: 2.4rem;
-      }
-    }
-
-    @include media-min ( $lg ) {
-      padding: 24px 0;
-      &::before {
         top: 24px;
       }
     }
 
+    @include media-min ( $lg ) {
+      padding: 34px 0;
+      &::before {
+        top: 34px;
+      }
+    }
+
     @include media-min ( $xl ) {
-      padding: 32px 0;
+      padding: 44px 0;
       &::before {
         font-size: 3.4rem;
-        top: 32px;
+        top: 44px;
       }
     }
   }
@@ -123,10 +80,9 @@
 
   &__item-text {
     margin: 0;
-    color: var(--gray);
 
     @include media-min ( $md ) {
-      color: var(--white);
+      color: var(--alt-color);
     }
   }
 }

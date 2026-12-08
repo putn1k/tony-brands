@@ -119,6 +119,11 @@
     @include media-min ( $md ) {
       width: auto;
       max-width: none;
+      align-self: flex-start;
+    }
+
+    @include media-min ( $lg ) {
+      align-self: flex-end;
     }
   }
 }

@@ -1,28 +1,10 @@
 .request-task {
   text-align: center;
-  color: var(--white);
-  background-color: var(--black);
-  padding: 48px 16px;
   border-radius: 20px;
   border-bottom-left-radius: 0;
   border-bottom-right-radius: 0;
-
-  @include media-min ( $lg ) {
-    padding: 64px 16px;
-  }
-
-  @include media-min ( $xl ) {
-    padding: 96px 16px;
-  }
-
-  &__alt-color {
-    color: var(--gray-dark);
-  }
-
-  &__title {
-    margin: 0;
-    margin-bottom: 32px;
-  }
+  padding-left: 15px;
+  padding-right: 15px;
 
   &__descr {
     max-width: 720px;
@@ -34,19 +16,7 @@
     }
   }
 
-  &__subtitle {
-    margin: 0;
-    margin-bottom: 8px;
-  }
-
-  &__text {
-    margin: 0;
-    color: var(--gray);
-  }
-
   &__btn {
-    margin-top: 64px;
-
     @include media-min ( $lg ) {
       padding: 14px 48px;
     }

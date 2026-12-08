@@ -1,9 +1,11 @@
-<section class="completed-projects">
+<section class="section completed-projects">
   <div class="is-container">
-    <h2 class="completed-projects__title h2" data-anim="fade-up"><span class="is-stroked is-stroked--wide">Реализованные</span>&#32;<span class="completed-projects__alt-color">проекты</span></h2>
-    <p class="completed-projects__subtitle t2" data-anim="fade-up">Одежда и сувенирная продукция, уже произведенные и доставленные клиентам</p>
+    <h2 class="h2 section__title" data-anim="fade-up"><span class="is-stroked is-stroked--wide">Реализованные</span>&#32;<span class="section__alt-color">проекты</span></h2>
+    <div class="section__descr">
+      <p class="t2 section__subtitle" data-anim="fade-up">Одежда и сувенирная продукция, уже произведенные и доставленные клиентам</p>
+    </div>
     <div class="completed-projects__filters" data-filters="projects" data-anim="fade-up">
-      <ul class="filter-list t3">
+      <ul class="t3 filter-list">
         <li><button class="is-apply filter-list__btn" type="button" data-filter-item="all">Все кейсы</button></li>
         <li><button class="filter-list__btn" type="button" data-filter-item="cl">Одежда</button></li>
         <li><button class="filter-list__btn" type="button" data-filter-item="sv">Сувенирная продукция</button></li>
@@ -12,7 +14,7 @@
     </div>
   </div>
 
-  <div class="completed-projects__cards-wrapper" data-anim="fade-up">
+  <div class="section__descr completed-projects__cards-wrapper" data-anim="fade-up">
     <div class="completed-projects__cards gsap-marquee is-boosted-marquee" data-marquee-speed="100" data-marquee-boost="2.5" data-marquee-stop="1300">
       <div class="gsap-marquee__track completed-projects__marquee-track">
         <div class="gsap-marquee__group gsap-marquee__group--stretch completed-projects__marquee-group" data-filter-list="projects">
@@ -28,7 +30,7 @@
   </div>
 
   <div class="is-container">
-    <a class="completed-projects__btn t3" href="#" data-anim="fade-up">
+    <a class="t3 section__arrow-link" href="#" data-anim="fade-up">
       <span>Смотреть все проекты</span>
       <svg aria-hidden="true">
         <use xlink:href="assets/img/sprite.svg#arrow-right"></use>

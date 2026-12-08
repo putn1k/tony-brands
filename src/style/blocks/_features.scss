@@ -1,36 +1,28 @@
 .features {
-  padding: 96px 0 48px;
-
-  @include media-min ( $lg ) {
-    padding: 128px 0 64px;
-  }
 
   &__title {
-    margin: 0;
-    margin-bottom: 48px;
     max-width: 1440px;
+  }
 
-    @include media-min ( $lg ) {
-      margin-bottom: 96px;
+  &__list {
+    display: grid;
+    row-gap: 18px;
+
+    @include media-min ( $md ) {
+      row-gap: 24px;
+    }
+
+    @include media-min ( $xl ) {
+      row-gap: 34px;
     }
   }
 
-  &__alt-color {
-    color: var(--gray-light);
-  }
-
   &__item {
-    margin-bottom: 24px;
-
     @include media-min ( $lg ) {
       display: grid;
       grid-template-columns: 40% 60%;
       column-gap: 30px;
       align-items: end;
-    }
-
-    @include media-min ( $xl ) {
-      margin-bottom: 32px;
     }
   }
 
@@ -51,15 +43,4 @@
     margin: 0;
     color: var(--gray-dark);
   }
-
-  &__marquee {
-    margin-top: 64px;
-    padding: 32px 0 0;
-
-    @include media-min ( $lg ) {
-      margin-top: 64px;
-      padding: 64px 0 0;
-    }
-  }
-
 }

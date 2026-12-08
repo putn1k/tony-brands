@@ -1,0 +1,118 @@
+.section {
+  --alt-color: var(--gray-light);
+  --text-color: var(--gray-dark);
+
+  padding-top: 70px;
+  padding-bottom: 70px;
+  color: var(--black);
+  background-color: var(--white);
+
+  &--dark {
+    --alt-color: var(--white);
+    --text-color: var(--gray);
+
+    color: var(--gray);
+    background-color: var(--black);
+    background-image: var(--section-bg);
+    background-repeat: no-repeat;
+    background-position: top left;
+    background-size: cover;
+  }
+
+  @include media-min ( $md ) {
+    padding-top: 80px;
+    padding-bottom: 80px;
+  }
+
+  @include media-min ( $lg ) {
+    padding-top: 100px;
+    padding-bottom: 100px;
+  }
+
+  @include media-min ( $lg-e ) {
+    padding-top: 110px;
+    padding-bottom: 110px;
+  }
+
+  @include media-min ( $xl ) {
+    padding-top: 160px;
+    padding-bottom: 160px;
+  }
+
+  &__alt-color {
+    color: var(--alt-color);
+  }
+
+  &__title {
+    margin: 0;
+    margin-bottom: 24px;
+
+      @include media-min ( $md ) {
+        margin-bottom: 34px;
+      }
+
+      @include media-min ( $xl ) {
+        margin-bottom: 44px;
+      }
+  }
+
+  &__descr {
+    margin: 0;
+    margin-bottom: 48px;
+
+    @include media-min ( $md ) {
+      margin-bottom: 68px;
+    }
+
+    @include media-min ( $xl ) {
+      margin-bottom: 104px;
+    }
+  }
+
+  &__subtitle {
+    margin: 0;
+  }
+
+  &__text {
+    display: none;
+
+    @include media-min ( $md ) {
+      display: block;
+      margin: 0;
+      margin-top: 6px;
+      color: var(--text-color);
+    }
+
+    @include media-min ( $lg-e ) {
+      margin-top: 8px;
+    }
+  }
+
+  &__arrow-link {
+    --link-line: transparent;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+
+    @include any-hover {
+      &:hover {
+        --arrow-x: 8px;
+      }
+    }
+
+    & span {
+      white-space: nowrap;
+    }
+
+    & svg {
+      width: calc(1.4em * (53 / 16));
+      height: 1.4em;
+      flex-shrink: 0;
+      margin-left: 1.4em;
+      transition: var(--duration-default);
+      transition-property: transform;
+      transform: translateX(var(--arrow-x, 0));
+    }
+  }
+}
