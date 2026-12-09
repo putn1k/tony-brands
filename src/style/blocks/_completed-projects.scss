@@ -54,6 +54,7 @@
   }
 
   &__marquee-group {
+
     @include media-min ( $lg ) {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -61,5 +62,10 @@
     @include media-min ( $xl ) {
       gap: 24px 20px;
     }
+  }
+
+  &__card {
+    padding-top: 10px;
+    padding-bottom: 14px;
   }
 }
