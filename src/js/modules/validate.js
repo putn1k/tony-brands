@@ -76,7 +76,7 @@ const sendData = ( evt, url, isSendJSON = false, isOk, isError ) => {
     } );
 };
 
-export const validateForms = () => {
+const validateForms = () => {
   const forms = document.querySelectorAll( 'form[data-validate]' );
 
   if ( forms.length < 1 ) return;
@@ -126,4 +126,12 @@ export const validateForms = () => {
       sendData( evt, evt.target.action, false, isSendOk, isSendError );
     } );
   } );
+};
+
+export {
+  getRule,
+  sendData,
+  isSendOk,
+  isSendError,
+  validateForms,
 };
