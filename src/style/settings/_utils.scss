@@ -148,21 +148,3 @@ input[type="file"].visually-hidden {
     color: var(--slash-color, var(--red));
   }
 }
-
-.is-starnote {
-  position: relative;
-
-  &::after {
-    content: "*";
-    position: absolute;
-    top: -4px;
-    right: -4px;
-    font-size: 14px;
-  }
-}
-
-.is-starnote-link {
-  &::before {
-    content: '*';
-  }
-}
