@@ -11,6 +11,17 @@
     margin-right: 24px;
     font-weight: 500;
 
+    @include any-hover {
+      transition: var(--duration-default);
+      transition-property: color;
+    };
+
+    @include any-hover {
+      &:hover {
+        color: var(--black);
+      }
+    }
+
     &.is-apply {
       color: var(--red);
       text-decoration: underline;

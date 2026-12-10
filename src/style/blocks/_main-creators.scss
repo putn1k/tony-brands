@@ -12,7 +12,7 @@
     max-width: 640px;
 
     @include media-min ( $lg ) {
-      max-width: 1080px;
+      max-width: none;
     }
   }
 
@@ -22,7 +22,7 @@
     }
 
     @include media-min ( $lg ) {
-      max-width: 840px;
+      max-width: none;
     }
   }
 

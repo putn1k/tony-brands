@@ -3,16 +3,6 @@
 
   overflow: hidden;
 
-  &__text {
-    @include media-min ( $md ) {
-      max-width: 550px;
-    }
-
-    @include media-min ( $lg ) {
-      max-width: 840px;
-    }
-  }
-
   &__cards {
     width: 100%;
   }

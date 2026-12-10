@@ -6,13 +6,31 @@
   padding-left: 15px;
   padding-right: 15px;
 
-  &__descr {
-    max-width: 720px;
+  &__subtitle {
     margin-left: auto;
     margin-right: auto;
+    @include media-min ( $lg ) {
+      max-width: 600px;
+    }
 
     @include media-min ( $xl ) {
-      max-width: 1024px;
+      margin-left: auto;
+      margin-right: auto;
+      max-width: 900px;
+    }
+  }
+
+  &__text {
+    @include media-min ( $lg ) {
+      margin-left: auto;
+      margin-right: auto;
+      max-width: 696px;
+    }
+
+    @include media-min ( $xl ) {
+      margin-left: auto;
+      margin-right: auto;
+      max-width: 1040px;
     }
   }
 
