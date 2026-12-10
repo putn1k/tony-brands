@@ -12,9 +12,6 @@ import {
   initScrollObserver,
 } from './scroll-observer.js';
 import {
-  initModals
-} from './modal.js';
-import {
   initGSAPAnimation
 } from './gsap.js';
 import { initFilters } from './filter-list.js';
@@ -35,7 +32,6 @@ const initSiteSettings = () => {
   iosVhFix();
   initScrollObserver();
   initScrollDirectionObserver();
-  initModals();
   new SmoothScroll( 'a[href*="#"]', smoothScrollConfig );
   new AcceptCookiePopup();
   [ '[data-gallery]' ].map( ( item ) => baguetteBox.run( item ) );

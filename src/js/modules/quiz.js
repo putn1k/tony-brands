@@ -1,4 +1,5 @@
 import JustValidate from 'just-validate';
+import JustPhoneMask from 'just-phone-mask';
 import { initSlider } from "./slider.js";
 import { sliderConfig, validateConfig } from './configs.js';
 import { getRule, sendData, isSendOk, isSendError } from './validate.js';
@@ -17,7 +18,12 @@ export default class Quiz {
 
   init() {
     this.slider = initSlider( this.ID, sliderConfig.quiz );
+    this.slider.slides.map( (slide, i) => {
+      slide.dataset.quizStep = i;
+    });
   }
+
+
 
   destroy() {
     this.slider.destroy();
@@ -28,6 +34,8 @@ export default class Quiz {
 
     const validationRules = new JustValidate( this.ID, validateConfig.justValidate );
     const requiredFields = this.form.querySelectorAll( '[required]' );
+
+    new JustPhoneMask( validateConfig.mask );
 
     requiredFields.forEach( ( input ) => {
       switch ( input.dataset.validate ) {
@@ -65,8 +73,29 @@ export default class Quiz {
       }
     } );
 
-    validationRules.onSuccess( ( evt ) => {
-      sendData( evt, evt.target.action, false, isSendOk, isSendError );
-    } );
+    validationRules.onFail( this.onFaliValidate );
+    validationRules.onSuccess( this.onSuccessValidate );
   }
+
+  onSuccessValidate = ( evt ) => {
+    sendData( evt, evt.target.action, false, isSendOk, isSendError );
+  }
+
+  onFaliValidate = () => {
+    if ( !this.form || !this.slider ) return;
+
+    const firstInvalidElement = this.form.querySelector( '.is-invalid' );
+
+    if ( firstInvalidElement ) {
+      this.slider.slideTo( Quiz.getSlideIndexByEl( firstInvalidElement ) );
+      firstInvalidElement.focus();
+    }
+  }
+
+  static getSlideIndexByEl = ( el ) => {
+    const idx = el
+      .closest( '.swiper-slide' )
+      .dataset.quizStep;
+    return parseInt( idx, 10 );
+  };
 }
