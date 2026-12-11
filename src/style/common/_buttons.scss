@@ -75,6 +75,7 @@
   & svg {
     max-height: 1.34em;
     aspect-ratio: 53 / 16;
+    flex-shrink: 0;
     transition: var(--duration-default);
     transition-property: transform;
     transform: translateX(var(--arrow-x, 0));
@@ -110,6 +111,7 @@
   & svg {
     max-height: 1.34em;
     aspect-ratio: 53 / 16;
+    flex-shrink: 0;
     transition: var(--duration-default);
     transition-property: transform;
     transform: translateX(var(--arrow-x, 0));
