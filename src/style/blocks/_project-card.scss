@@ -11,6 +11,19 @@
   width: 230px;
   height: 100%;
 
+  @include any-hover {
+    --scale-img: 1.001;
+
+    transition: var(--duration-default);
+    transition-property: transform;
+
+    &:hover {
+      --scale-img: 1.03;
+
+      transform: translateY(-8px);
+    }
+  }
+
   @include media-min ( $md ) {
     border-radius: 6px;
     padding: 18px;
@@ -26,19 +39,35 @@
     border-radius: 8px;
   }
 
-  &__img {
-    width: 100%;
+  &__img-wrapper {
+    overflow: hidden;
     border-radius: 8px;
-    aspect-ratio: 208 / 266;
 
     @include media-min ( $md ) {
       border-radius: 15px;
-      aspect-ratio: 357 / 445;
     }
 
     @include media-min ( $xl ) {
       border-radius: 20px;
+    }
+  }
+
+  &__img {
+    width: 100%;
+    aspect-ratio: 208 / 266;
+
+    @include media-min ( $md ) {
+      aspect-ratio: 357 / 445;
+    }
+
+    @include media-min ( $xl ) {
       aspect-ratio: 510 / 662;
+    }
+
+    @include any-hover {
+      transform: scale(var(--scale-img));
+      transition: var(--duration-default);
+      transition-property: transform;
     }
   }
 
