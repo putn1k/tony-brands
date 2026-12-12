@@ -10,7 +10,6 @@
   },
   "globals": {
     "AcceptCookiePopup": "readonly",
-    "baguetteBox": "readonly",
     "HystModal": "readonly",
     "JustPhoneMask": "readonly",
     "JustValidate": "readonly",

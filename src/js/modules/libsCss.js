@@ -1,5 +1,4 @@
 import 'normalize.css';
-import 'baguettebox.js/dist/baguetteBox.min.css';
 import 'swiper/css';
 import 'swiper/css/pagination';
 import 'swiper/css/navigation';
