@@ -6,4 +6,5 @@ import 'swiper/css/autoplay';
 import 'swiper/css/effect-fade';
 import 'swiper/css/effect-coverflow';
 import 'hystmodal/css';
+import 'just-gallery/dist/just-gallery.min.css';
 import '../../style/main.scss';

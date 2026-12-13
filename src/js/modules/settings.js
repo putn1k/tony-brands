@@ -1,3 +1,4 @@
+import JustGallery from 'just-gallery';
 import SmoothScroll from 'smooth-scroll';
 import AcceptCookiePopup from 'accept-cookie-popup';
 import Lenis from 'lenis';
@@ -38,6 +39,7 @@ const initSiteSettings = () => {
   initFilters();
   initPopups();
   initFormFileFields();
+  new JustGallery();
 };
 
 export {
