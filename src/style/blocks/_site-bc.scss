@@ -1,0 +1,20 @@
+.site-bc {
+  color: var(--gray);
+
+  & a {
+    text-decoration-color: transparent;
+
+    @include any-hover {
+      transition: var(--duration-fast) ease-in-out;
+      transition-property: text-decoration-color;
+
+      &:hover {
+        text-decoration-color: currentColor;
+      }
+    }
+  }
+
+  .current-item {
+    color: var(--gray-dark);
+  }
+}

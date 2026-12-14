@@ -1,0 +1,18 @@
+.page-top {
+  padding-top: 76px;
+  padding-bottom: 48px;
+
+  @include media-min ( $md ) {
+    padding-top: 86px;
+    padding-bottom: 68px;
+  }
+
+  @include media-min ( $lg ) {
+    padding-top: 138px;
+  }
+
+  @include media-min ( $xl ) {
+    padding-top: 160px;
+    padding-bottom: 104px;
+  }
+}
