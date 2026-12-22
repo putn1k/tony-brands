@@ -12,6 +12,7 @@ import {
 } from './modules/validate.js';
 import { initStories } from './modules/stories.js';
 import { initModals } from './modules/modal.js';
+import { createYandexMap } from './modules/ymap.js';
 
 document.addEventListener( 'DOMContentLoaded', () => {
   initSiteSettings();
@@ -22,5 +23,6 @@ document.addEventListener( 'DOMContentLoaded', () => {
     initModals();
     initSliders();
     initStories();
+    createYandexMap();
   } );
 } );

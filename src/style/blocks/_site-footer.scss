@@ -115,6 +115,8 @@
   }
 
   &__icons-nav {
+    --icon-size: 42px;
+
     margin: 32px 0;
 
     & ul {
@@ -136,8 +138,6 @@
     }
 
     & svg {
-      width: 42px;
-      height: 42px;
       transition: var(--duration-fast);
       transition-property: color;
 

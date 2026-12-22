@@ -1,0 +1,82 @@
+<section class="page-contacts">
+  <div class="is-container">
+    <div class="page-contacts__top">
+      @include('top.html')
+    </div>
+    <h1 class="h2 page-contacts__title">Контакты</h1>
+    <p class="t2 page-contacts__text page-contacts__content">Мы находимся на связи и готовы ответить на вопросы создания и поставки корпоративной одежды и сувенирной продукции. Связаться можно любым удобным для вас способом или оставить заявку на сайте</p>
+    <div class="page-contacts__main">
+      <div>
+        <div class="page-contacts__content">
+          <ul class="page-contacts__list page-contacts__list--phones">
+            <li><a href="tel:+74951289596">+7 (495) 128 95 96</a></li>
+            <li><a href="tel:+79936935250">+7 (993) 693 52 50</a></li>
+          </ul>
+          <ul class="page-contacts__list">
+            <li><a href="mailto:welcome@tonybrands.ru">welcome@tonybrands.ru</a></li>
+          </ul>
+        </div>
+        <div class="page-contacts__content">
+          <p class="t2 page-contacts__adress">г. Москва, ул. Бутлерова, 17Б</p>
+          <p class="t2 page-contacts__schedule">
+            <span>пн-пт:</span>
+            <span>9:00-19:00 мск</span>
+          </p>
+        </div>
+        <ul class="page-contacts__socials">
+          <li>@include('../../blocks/iconed-contact.html', {icon: 'mmax-inv', title: 'Max', link: '#', isHideTitle: true})</li>
+          <li>@include('../../blocks/iconed-contact.html', {icon: 'tg-inv', title: 'Telegram', link: '#', isHideTitle: true})</li>
+          <li>@include('../../blocks/iconed-contact.html', {icon: 'bhnc-inv', title: 'Behance', link: '#', isHideTitle: true})</li>
+          <li>@include('../../blocks/iconed-contact.html', {icon: 'ptrs-inv', title: 'Pinterest', link: '#', isHideTitle: true})</li>
+          <li>@include('../../blocks/iconed-contact.html', {icon: 'dprf-inv', title: 'Dprofile', link: '#', isHideTitle: true})</li>
+        </ul>
+      </div>
+      <form class="page-contacts__form" action="#" data-validate id="page-contacts-form" autocomplete="off">
+        <input type="hidden" name="Форма" value="Открытая форма со страницы Контакты">
+        <label class="form-field">
+          <input class="form-field__input" type="text" name="Имя" placeholder="Введите Ваше имя">
+          <span class="form-field__label t-sm">Имя</span>
+        </label>
+        <label class="form-field">
+          <input class="form-field__input" type="tel" name="Телефон" data-validate="phone" placeholder="Введите телефон" required>
+          <span class="form-field__label t-sm">Телефон</span>
+        </label>
+        <label class="form-field">
+          <input class="form-field__input" type="email" name="E-mail" placeholder="Введите E-mail">
+          <span class="form-field__label t-sm">E-mail</span>
+        </label>
+        <label class="form-field">
+          <input class="form-field__input" type="text" name="Название&nbsp;компании" placeholder="Введите название вашей компании">
+          <span class="form-field__label t-sm">Название компании</span>
+        </label>
+        <label class="form-field">
+          <input class="form-field__input" type="text" name="Сайт&nbsp;компании" data-validate="company-site-url" placeholder="Введите адрес вашего сайта" required>
+          <span class="form-field__label t-sm">Сайт</span>
+        </label>
+        <div class="form-field">
+          <select class="form-field__input form-field__input--select" name="Способ&nbsp;связи">
+            <option value="" disabled selected hidden>Выберите способ связи</option>
+            <option value="Telegram">Telegram</option>
+            <option value="Max">Max</option>
+            <option value="What's App">What's App</option>
+            <option value="Почта">Почта</option>
+            <option value="Звонок по телефону">Звонок по телефону</option>
+          </select>
+          <span class="form-field__label t-sm">Как с вами удобнее связаться?</span>
+        </div>
+        <label class="form-field page-contacts__wide-field">
+          <textarea class="form-field__input form-field__input--area" name="Комментарии" placeholder="Напишите нам то, что поможет нам лучше узнать о задаче (например, тип мерча, сроки, бюджет, особые пожелания)"></textarea>
+          <span class="form-field__label t-sm">Комментарии</span>
+        </label>
+        <div class="form-change t-sm page-contacts__wide-field">
+          <label>
+            <input class="form-change__input form-change__input--light" type="checkbox" data-validate="confirm" required>
+            <span class="form-change__label">@include('../../blocks/confirm-text.html')</span>
+          </label>
+        </div>
+        <button class="btn btn--accent page-contacts__submit page-contacts__wide-field" type="submit">Отправить</button>
+      </form>
+    </div>
+  </div>
+</section>
+@include('map.html')

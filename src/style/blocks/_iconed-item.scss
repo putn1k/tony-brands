@@ -7,6 +7,8 @@
 
   &__icon {
     flex-shrink: 0;
+    width: var(--icon-size, var(--icon-width, 34px));
+    height: var(--icon-size, var(--icon-height, 34px));
   }
 
   &__text {
