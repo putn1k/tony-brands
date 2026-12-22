@@ -73,8 +73,8 @@
   }
 
   & svg {
-    max-height: 1.34em;
-    aspect-ratio: 53 / 16;
+    width: 70px;
+    height: 20px;
     flex-shrink: 0;
     transition: var(--duration-default);
     transition-property: transform;
@@ -83,10 +83,20 @@
 
   @include media-min ( $lg ) {
     padding: 10px 16px;
+
+    & svg {
+      width: 90px;
+      height: 27px;
+    }
   }
 
   @include media-min ( $xl ) {
     padding: 12px 32px;
+
+    & svg {
+      width: 133px;
+      height: 40px;
+    }
   }
 }
 
@@ -109,8 +119,8 @@
   }
 
   & svg {
-    max-height: 1.34em;
-    aspect-ratio: 53 / 16;
+    width: 70px;
+    height: 20px;
     flex-shrink: 0;
     transition: var(--duration-default);
     transition-property: transform;
@@ -119,9 +129,19 @@
 
   @include media-min ( $lg ) {
     padding: 10px 16px;
+
+    & svg {
+      width: 90px;
+      height: 27px;
+    }
   }
 
   @include media-min ( $xl ) {
     padding: 12px 32px;
+
+    & svg {
+      width: 133px;
+      height: 40px;
+    }
   }
 }
