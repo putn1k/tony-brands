@@ -3,7 +3,7 @@
   background-color: var(--black);
   background-image: url('../img/gradients/gradient-v5.webp');;
   background-repeat: no-repeat;
-  background-position: top left;
+  background-position: top center;
   background-size: cover;
   padding-bottom: 70px;
 
@@ -132,14 +132,15 @@
   &__form {
     display: grid;
     row-gap: 14px;
-    color: var(--black);
-    background-color: var(--white);
-    padding: 34px 12px;
-    border-radius: 20px;
+    align-items: start;
 
     @include media-min ( $md ) {
       grid-template-columns: repeat(2, 1fr);
       column-gap: 24px;
+    }
+
+    @include media-min ( $lg ) {
+      --area-height: 6em;
     }
   }
 
@@ -151,5 +152,9 @@
 
   &__submit {
     margin-top: 10px;
+
+    @include media-min ( $xl ) {
+      padding: 14px 32px;
+    }
   }
 }
