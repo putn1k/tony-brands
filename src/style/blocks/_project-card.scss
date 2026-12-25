@@ -11,6 +11,10 @@
   width: 230px;
   height: 100%;
 
+  &--fullwidth {
+    width: auto;
+  }
+
   @include any-hover {
     --scale-img: 1.001;
 
@@ -28,6 +32,10 @@
     border-radius: 6px;
     padding: 18px;
     width: 394px;
+
+    &--fullwidth {
+      width: auto;
+    }
   }
 
   @include media-min ( $lg ) {

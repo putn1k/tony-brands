@@ -1,0 +1,88 @@
+.page-elements {
+  &__title {
+    margin: 0;
+    margin-bottom: 24px;
+
+      @include media-min ( $md ) {
+        margin-bottom: 34px;
+      }
+
+      @include media-min ( $xl ) {
+        margin-bottom: 44px;
+      }
+  }
+
+  &__grid {
+    @include media-min ( $lg ) {
+      display: grid;
+      grid-template-columns: 1fr 4fr;
+      column-gap: 20px;
+    }
+  }
+
+  &__side {
+    @include media-min ( $lg ) {
+      border-right: 1px solid var(--gray);
+    }
+  }
+
+  &__side-btn {
+    @include btn-reset;
+
+    margin-bottom: 24px;
+    color: var(--gray-dark);
+
+    @include media-min ( $lg ) {
+      display: none;
+    }
+  }
+
+  &__main {
+    padding-bottom: 70px;
+
+    @include media-min ( $md ) {
+      padding-bottom: 80px;
+    }
+
+    @include media-min ( $lg ) {
+      padding-bottom: 100px;
+    }
+
+    @include media-min ( $lg-e ) {
+      padding-bottom: 110px;
+    }
+
+    @include media-min ( $xl ) {
+      padding-bottom: 160px;
+    }
+  }
+
+  &__content {
+    display: grid;
+    gap: 20px;
+
+    @include media-min ( $md ) {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    @include media-min ( $lg ) {
+      grid-template-columns: repeat(4, 1fr);
+    }
+  }
+
+  &__more-btn-wrapper {
+    text-align: center;
+  }
+
+  &__more-btn {
+    margin-top: 48px;
+
+    @include media-min ( $md ) {
+      margin-top: 68px;
+    }
+
+    @include media-min ( $xl ) {
+      margin-top: 104px;
+    }
+  }
+}

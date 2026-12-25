@@ -55,6 +55,7 @@ const onCloseComplete = () => {
 
 const onMenuClick = ( evt ) => {
   if ( !evt.target.closest('.burger-menu') ) return;
+  if ( evt.target.closest('.burger-menu__window') ) return;
 
   if ( evt.target.closest('[data-hystmodal]') ) {
     menuEl.classList.add( 'is-standby-default' );
@@ -82,6 +83,5 @@ const initMobileMenu = () => {
 };
 
 export {
-  onCloseClick,
   initMobileMenu,
 };

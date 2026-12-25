@@ -4,6 +4,7 @@ import {
   initSiteSettings
 } from './modules/settings.js';
 import { initMobileMenu } from './modules/mobile-menu.js';
+import { initSideMenu } from './modules/side-menu.js';
 import {
   initSliders
 } from './modules/slider.js';
@@ -17,6 +18,7 @@ import { createYandexMap } from './modules/ymap.js';
 document.addEventListener( 'DOMContentLoaded', () => {
   initSiteSettings();
   initMobileMenu();
+  initSideMenu();
 
   window.addEventListener( 'load', () => {
     validateForms();

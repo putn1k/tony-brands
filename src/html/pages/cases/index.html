@@ -1,0 +1,38 @@
+<section>
+  <div class="is-container">
+    @include('top.html')
+    <div class="page-elements">
+      <h1 class="h2 page-elements__title">Кейсы</h1>
+      <div class="page-elements__grid">
+        <div class="page-elements__side">
+          <button class="page-elements__side-btn" type="button" id="side-menu-btn">
+            <svg width="25" height="21" aria-hidden="true">
+              <use xlink:href="assets/img/sprite.svg#settings"></use>
+            </svg>
+          </button>
+          @include('filters.html')
+        </div>
+        <div class="page-elements__main">
+          <div class="page-elements__content">
+            @include('../main/project-card.html', {full: true, title: 'Худи со стикерами для IBS', img: '01'})
+            @include('../main/project-card.html', {full: true, title: 'Жилет для университета Льва Толстого', img: '02'})
+            @include('../main/project-card.html', {full: true, title: 'Новогодний подарок для MJCom', img: '03'})
+            @include('../main/project-card.html', {full: true, title: 'Новогодний подарок для Мармеладыч', img: '04'})
+            @include('../main/project-card.html', {full: true, title: 'Стикерное худи для ВкусВилл', img: '05'})
+            @include('../main/project-card.html', {full: true, title: 'Худи со стикерами для IBS', img: '01'})
+            @include('../main/project-card.html', {full: true, title: 'Жилет для университета Льва Толстого', img: '02'})
+            @include('../main/project-card.html', {full: true, title: 'Новогодний подарок для MJCom', img: '03'})
+            @include('../main/project-card.html', {full: true, title: 'Новогодний подарок для Мармеладыч', img: '04'})
+            @include('../main/project-card.html', {full: true, title: 'Стикерное худи для ВкусВилл', img: '05'})
+            @include('../main/project-card.html', {full: true, title: 'Худи со стикерами для IBS', img: '01'})
+            @include('../main/project-card.html', {full: true, title: 'Жилет для университета Льва Толстого', img: '02'})
+          </div>
+
+          <div class="page-elements__more-btn-wrapper">
+            <button class="btn btn--sec page-elements__more-btn" type="button">Показать еще</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
