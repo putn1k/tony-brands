@@ -2,18 +2,12 @@
   color: var(--gray);
   background-color: var(--black);
   border-top: 1px solid var(--gray-dark);
-  padding-top: 48px;
+  padding-top: 16px;
   padding-bottom: 16px;
 
-  @include media-min ( $lg ) {
-    padding-top: 64px;
-  }
-
-  @include media-min ( $xl ) {
-    padding-top: 96px;
-  }
-
   &__cols {
+    padding-top: 32px;
+
     @include media-min ( $md ) {
       display: flex;
       justify-content: space-between;
@@ -22,6 +16,11 @@
 
     @include media-min ( $lg ) {
       margin-bottom: 24px;
+      padding-top: 48px;
+    }
+
+    @include media-min ( $xl ) {
+      padding-top: 80px;
     }
   }
 
@@ -176,6 +175,7 @@
   &__cropped-logo {
     overflow: hidden;
     aspect-ratio: 375 / 33;
+    margin-bottom: 16px;
 
     & img {
       display: block;
@@ -185,6 +185,10 @@
 
   &__bottom {
     color: var(--gray-dark);
+
+    & p {
+      margin: 0;
+    }
 
     & a {
       @include any-hover {
