@@ -40,6 +40,11 @@ const getRule = ( rule, message, value = true ) => {
 const sendData = ( evt, url, isSendJSON = false, isOk, isError ) => {
   const errorNode = evt.target;
   const data = new FormData( evt.target );
+
+  if ( evt.target.dataset.action ) {
+    data.append('action', evt.target.dataset.action);
+  }
+
   const params = {
     method: 'POST',
   };
@@ -123,7 +128,7 @@ const validateForms = () => {
       }
     } );
     validationRules.onSuccess( ( evt ) => {
-      sendData( evt, evt.target.action, false, isSendOk, isSendError );
+      sendData( evt, window.ajaxHandler, false, isSendOk, isSendError );
     } );
   } );
 };

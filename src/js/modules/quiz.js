@@ -78,7 +78,7 @@ export default class Quiz {
   }
 
   onSuccessValidate = ( evt ) => {
-    sendData( evt, evt.target.action, false, isSendOk, isSendError );
+    sendData( evt, window.ajaxHandler, false, isSendOk, isSendError );
   }
 
   onFaliValidate = () => {

@@ -186,10 +186,6 @@
   &__bottom {
     color: var(--gray-dark);
 
-    & p {
-      margin: 0;
-    }
-
     & a {
       @include any-hover {
         transition: var(--duration-default);
@@ -205,6 +201,10 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
+
+      & p {
+        margin: 0;
+      }
     }
   }
 

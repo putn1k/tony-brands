@@ -148,3 +148,12 @@ input[type="file"].visually-hidden {
     color: var(--slash-color, var(--red));
   }
 }
+
+.is-fullpage {
+  display: flex;
+  flex-direction: column;
+
+  &__block {
+    flex-grow: 1;
+  }
+}

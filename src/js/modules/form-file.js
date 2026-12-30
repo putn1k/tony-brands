@@ -1,9 +1,11 @@
 const inMb = 1024 * 1024;
 const MAX_UPLOAD_SIZE = 10 * inMb;
 
+const THEME_PATH = window.wp_theme_path ? `${window.wp_theme_path}/` : '';
+
 const MAX_FILES = 5;
 const START_MESSAGE = 'Перетащите файлы сюда, чтобы прикрепить';
-const ICON_SRC = 'assets/img/sprite.svg#file';
+const ICON_SRC = `${THEME_PATH}assets/img/sprite.svg#file`;
 
 const ALLOWED_EXTENSIONS = new Set([
   'png',
