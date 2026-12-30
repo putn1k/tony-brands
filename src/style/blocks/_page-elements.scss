@@ -61,6 +61,14 @@
     display: grid;
     gap: 20px;
 
+    &.show-new-items {
+      --card-display: none;
+
+      & .is-new-item {
+        --card-display: flex;
+      }
+    }
+
     @include media-min ( $md ) {
       grid-template-columns: repeat(3, 1fr);
     }

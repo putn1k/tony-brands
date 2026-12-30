@@ -1,12 +1,16 @@
+import { handleNewItems } from "./new-items-handler.js";
+
 const setupToggle = ( btn ) => {
   btn.addEventListener('click', ( evt ) => {
     evt.preventDefault();
 
-    if (!btn.classList.contains('is-on')) {
-      btn.classList.add('is-on');
+    if (!evt.currentTarget.classList.contains('is-on')) {
+      evt.currentTarget.classList.add('is-on');
     } else {
-      btn.classList.remove('is-on');
+      evt.currentTarget.classList.remove('is-on');
     }
+
+    handleNewItems( evt.currentTarget );
   });
 };
 
